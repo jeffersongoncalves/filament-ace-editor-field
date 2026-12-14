@@ -44,7 +44,7 @@ jobs:
 
           # Optional
           # If your project keeps separate branches for major releases, and you want to point the compare URL
-          # in the "Unreleased"-heading to the corresponding major release branch (eg. `2.x`), then enable the option
+          # in the "Unreleased"-heading to the corresponding major release branch (eg. `3.x`), then enable the option
           # below.
           # `compare-url-target-revision` will change how the compare URL is composed and will replace
           # `v2.0.1...HEAD` with `v2.0.1...2.x`.
